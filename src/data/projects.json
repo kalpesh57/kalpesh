@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "eLibrary (Full-stack)",
+    "description": "Vite + React frontend, Django backend, MySQL. Search, issue system, admin panel.",
+    "tech": ["React","Django","MySQL"],
+    "github": "https://github.com/your-username/elibrary",
+    "live": ""
+  },
+  {
+    "id": 2,
+    "title": "Portfolio Starter",
+    "description": "Animated portfolio using React, Bootstrap and Framer Motion.",
+    "tech": ["React","Bootstrap","Framer Motion"],
+    "github": "https://github.com/your-username/portfolio-starter",
+    "live": ""
+  }
+]
